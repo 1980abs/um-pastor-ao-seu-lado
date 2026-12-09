@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Um Pastor ao Seu Lado — 365 sermões, um para cada dia do ano</title>
+<meta name="description" content="Um livro digital com 365 sermões, um para cada dia do ano. Uma palavra de Deus para cada momento da sua vida, a qualquer hora.">
+<meta property="og:title" content="Um Pastor ao Seu Lado — 365 sermões">
+<meta property="og:description" content="Uma palavra de Deus para cada momento da sua vida, a qualquer hora.">
+<meta property="og:image" content="img/livro-3d.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500&family=DM+Sans:wght@400;500;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+
+<!-- ===== PIXEL DA META: cole aqui o código do seu Pixel (Gerenciador de Eventos > Pixel > Instalar manualmente) ===== -->
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,sans-serif;color:#2a2f3a;background:#fffdf8;line-height:1.6;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.serif{font-family:Lora,Georgia,serif}
+.ouro{color:#e6c67a}
+.cap{font-size:12px;letter-spacing:.28em;text-transform:uppercase;font-weight:700;color:#b8893b}
+h2{font-family:Lora,Georgia,serif;font-size:clamp(28px,4.4vw,40px);line-height:1.2;color:#13204a;margin:10px 0 18px}
+.btn{display:inline-block;background:linear-gradient(180deg,#f3d58a,#d9a94a);color:#1a1405;text-decoration:none;font-weight:700;font-size:18px;
+  padding:18px 34px;border-radius:999px;box-shadow:0 10px 30px rgba(217,169,74,.35),inset 0 -2px 0 rgba(0,0,0,.12);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.mini{font-size:13.5px;color:#8a8370;margin-top:12px}
+/* topo */
+.topo{background:#0b1330;color:#e9d39d;text-align:center;font-size:12px;letter-spacing:.3em;font-weight:700;padding:10px 12px}
+/* hero */
+.hero{background:radial-gradient(110% 80% at 70% 0%,#26346b 0%,#0e1636 55%,#080d22 100%);color:#f3ead6;padding:56px 0 70px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center}
+.hero h1{font-family:Lora,Georgia,serif;font-size:clamp(34px,5.4vw,56px);line-height:1.1;font-weight:700;color:#fff8e8}
+.hero h1 em{font-style:italic;color:#e6c67a;font-weight:500}
+.hero p.sub{font-size:19px;color:#d8ceb6;margin:20px 0 28px;max-width:520px}
+.selos{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+.selos span{border:1px solid rgba(233,207,134,.35);border-radius:999px;padding:7px 14px;font-size:14px;color:#efe3c4}
+.hero .mock{filter:drop-shadow(0 30px 50px rgba(0,0,0,.45));border-radius:18px;overflow:hidden}
+.preco{display:flex;align-items:baseline;gap:10px;margin-bottom:18px}
+.preco b{font-family:Montserrat,sans-serif;font-size:44px;color:#fff;line-height:1;white-space:nowrap}
+.preco span{color:#cfc4ab;font-size:15px}
+/* seções */
+section{padding:72px 0}
+.centro{text-align:center}
+.lead{font-size:19px;color:#4b5060;max-width:700px;margin:0 auto}
+/* dores */
+.dores{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+.dores div{background:#fff;border:1px solid #efe6d5;border-radius:14px;padding:18px 16px;font-family:Lora,serif;font-style:italic;color:#3a3326;font-size:16px;line-height:1.45}
+/* recebe */
+.bg-creme{background:#f6f0e3}
+.recebe{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.card{background:#fff;border-radius:16px;padding:24px 22px;box-shadow:0 2px 0 #eadfc8}
+.card .n{font-family:Montserrat,sans-serif;font-weight:800;font-size:34px;color:#b8893b;line-height:1}
+.card h3{font-family:Lora,serif;color:#13204a;font-size:20px;margin:10px 0 6px}
+.card p{font-size:15.5px;color:#555a67}
+/* estrutura do dia */
+.dia{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center}
+.dia img{border-radius:12px;box-shadow:0 20px 50px rgba(19,32,74,.18)}
+.passos{counter-reset:n;margin-top:10px}
+.passos div{counter-increment:n;position:relative;padding:14px 0 14px 58px;border-bottom:1px solid #efe6d5}
+.passos div:before{content:counter(n);position:absolute;left:0;top:13px;width:40px;height:40px;border-radius:50%;background:#13204a;color:#f3dc9c;
+  font-family:Lora,serif;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:18px}
+.passos b{color:#13204a;display:block;font-size:17px}
+.passos span{color:#5b6070;font-size:15.5px}
+/* meses */
+.meses{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+.mes{border-radius:14px;overflow:hidden;background:#13204a;color:#fff;text-align:left}
+.mes img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.mes div{padding:10px 14px 14px}
+.mes small{display:block;font-size:11px;letter-spacing:.2em;color:#e9cf86;text-transform:uppercase}
+.mes strong{font-family:Lora,serif;font-size:17px;font-weight:500}
+/* amostras */
+.amostras{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+.amostras img{border-radius:10px;box-shadow:0 12px 30px rgba(19,32,74,.18);border:1px solid #eadfc8}
+.amostras p{font-size:14px;color:#6b6556;margin-top:10px;text-align:center}
+/* escuro */
+.escuro{background:radial-gradient(120% 70% at 50% 0%,#1d2a5c,#0b1330 70%);color:#f3ead6}
+.escuro h2{color:#fff8e8}
+.big365{font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(90px,16vw,160px);line-height:1;color:#e6c67a;text-shadow:0 0 40px rgba(240,200,120,.25)}
+.oferta{max-width:560px;margin:30px auto 0;background:rgba(255,255,255,.04);border:1px solid rgba(233,207,134,.35);border-radius:20px;padding:30px 26px}
+.oferta ul{list-style:none;text-align:left;margin:0 0 24px}
+.oferta li{padding:8px 0 8px 30px;position:relative;color:#ece2c8;border-bottom:1px solid rgba(233,207,134,.12)}
+.oferta li:before{content:"✓";position:absolute;left:0;color:#e6c67a;font-weight:700}
+.oferta .preco{justify-content:center}
+.pag{font-size:13.5px;color:#b8ad93;margin-top:14px}
+/* como funciona */
+.como{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px;text-align:left}
+.como div{background:#fff;border:1px solid #efe6d5;border-radius:14px;padding:20px}
+.como b{font-family:Montserrat,sans-serif;color:#b8893b;font-size:14px;letter-spacing:.1em}
+.como p{margin-top:6px;font-size:15.5px}
+/* garantia */
+.garantia{display:flex;gap:24px;align-items:center;max-width:760px;margin:0 auto;background:#fff;border:1px solid #efe6d5;border-radius:18px;padding:26px}
+.garantia .selo{flex:none;width:110px;height:110px;border-radius:50%;background:#13204a;color:#f3dc9c;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  font-family:Montserrat,sans-serif;font-weight:800;font-size:34px;line-height:1;border:4px solid #e6c67a}
+.garantia .selo small{font-size:11px;letter-spacing:.15em;margin-top:4px}
+/* faq */
+.faq{max-width:760px;margin:30px auto 0}
+details{border-bottom:1px solid #eadfc8;padding:18px 4px}
+summary{cursor:pointer;font-weight:700;color:#13204a;font-size:17.5px;list-style:none;position:relative;padding-right:30px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:4px;top:-2px;font-size:24px;color:#b8893b}
+details[open] summary:after{content:"–"}
+details p{margin-top:10px;color:#4b5060}
+footer{background:#080d22;color:#8f8aa3;font-size:13.5px;text-align:center;padding:34px 22px;line-height:1.7}
+footer b{color:#d8ccb0}
+/* barra fixa no celular */
+.fixo{display:none}
+@media (max-width:860px){
+  body{font-size:16px}
+  section{padding:56px 0}
+  .hero{padding:34px 0 50px}
+  .hero .wrap,.dia{grid-template-columns:1fr}
+  .hero .mock{order:-1;max-width:420px;margin:0 auto}
+  .hero .txt{text-align:center}
+  .hero p.sub{margin-left:auto;margin-right:auto}
+  .selos,.preco{justify-content:center}
+  .preco{flex-direction:column;align-items:center;gap:6px}
+  .dores,.como{grid-template-columns:1fr 1fr}
+  .recebe{grid-template-columns:1fr}
+  .meses,.amostras{grid-template-columns:1fr 1fr}
+  .garantia{flex-direction:column;text-align:center}
+  .btn{width:100%;text-align:center;padding:18px 20px}
+  .fixo{display:block;position:fixed;left:0;right:0;bottom:0;z-index:9;background:rgba(8,13,34,.96);padding:10px 14px;box-shadow:0 -6px 20px rgba(0,0,0,.25)}
+  .fixo .btn{font-size:16px;padding:14px}
+  footer{padding-bottom:100px}
+}
+</style>
+</head>
+<body>
+
+<div class="topo">365 SERMÕES · UM PARA CADA DIA DO ANO</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="txt">
+      <h1>Imagine ter um pastor <em>ao seu lado</em> todos os dias do ano.</h1>
+      <p class="sub">365 sermões escritos para o que você está vivendo hoje: ansiedade, medo, família, perdas, dinheiro, dúvidas e recomeços. Uma palavra de Deus para cada momento, a qualquer hora.</p>
+      <div class="selos"><span>📖 365 sermões</span><span>🗓️ 12 temas</span><span>📱 Leia no celular</span></div>
+      <div class="preco"><b>R$ 27</b><span>pagamento único · acesso imediato</span></div>
+      <a class="btn" href="https://pay.kiwify.com.br/Mja7bup">QUERO O MEU LIVRO AGORA</a>
+      <p class="mini" style="color:#a9a08a">Pix, cartão ou boleto · Garantia de 7 dias</p>
+    </div>
+    <img class="mock" src="img/livro-3d.jpg" alt="Livro Um Pastor ao Seu Lado em capa dura">
+  </div>
+</header>
+
+<section class="centro">
+  <div class="wrap">
+    <div class="cap">Para você que...</div>
+    <h2>Precisa de uma palavra agora, e não tem a quem recorrer</h2>
+    <p class="lead">Nem sempre dá para ligar para o pastor às 2 da manhã. Este livro foi escrito para esses momentos.</p>
+    <div class="dores">
+      <div>"A ansiedade não me deixa dormir."</div>
+      <div>"Perdi alguém que eu amava muito."</div>
+      <div>"O meu casamento está em crise."</div>
+      <div>"Sinto que Deus está distante."</div>
+      <div>"As dívidas estão tirando o meu sono."</div>
+      <div>"Caí de novo no mesmo erro."</div>
+      <div>"O meu filho se afastou de Deus."</div>
+      <div>"Estou cansado de lutar."</div>
+    </div>
+    <p class="lead" style="margin-top:28px">Para cada uma dessas situações, e mais de 300 outras, existe um sermão esperando por você.</p>
+  </div>
+</section>
+
+<section class="bg-creme">
+  <div class="wrap">
+    <div class="dia">
+      <img src="img/p28.jpg" alt="Exemplo de uma página do livro: Dia 8">
+      <div>
+        <div class="cap">Como é cada dia</div>
+        <h2>Um sermão por dia, escrito como um pastor fala com você</h2>
+        <div class="passos">
+          <div><b>Uma conversa com você</b><span>O pastor fala com você sobre o que você está passando.</span></div>
+          <div><b>A Palavra</b><span>O versículo que Deus deixou para esse momento.</span></div>
+          <div><b>A mensagem</b><span>O que esse texto ensina e o que ele muda na sua vida.</span></div>
+          <div><b>Passo para hoje</b><span>Uma atitude prática para o coração e para a mente.</span></div>
+          <div><b>Oração</b><span>Para você orar com as suas palavras ou com as que estão ali.</span></div>
+        </div>
+        <p class="mini">Leitura de cerca de 5 minutos. Cabe na pausa do café ou antes de dormir.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="centro">
+  <div class="wrap">
+    <div class="cap">O que você recebe</div>
+    <h2>Um ano inteiro de caminhada com Deus</h2>
+    <div class="recebe">
+      <div class="card"><div class="n">365</div><h3>Sermões diários</h3><p>Um para cada dia do ano, sobre as situações reais que as pessoas vivem.</p></div>
+      <div class="card"><div class="n">12</div><h3>Temas mensais</h3><p>Recomeços, emoções, família, perdas, trabalho, fé, batalhas, esperança e mais.</p></div>
+      <div class="card"><div class="n">28</div><h3>Atalhos por sentimento</h3><p>A página "Encontre pelo que você sente" leva você direto ao dia de que precisa.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-creme centro">
+  <div class="wrap">
+    <div class="cap">Os 12 meses</div>
+    <h2>Uma jornada de janeiro a dezembro</h2>
+    <div class="meses">
+      <div class="mes"><img src="img/jan.jpg" alt=""><div><small>Janeiro</small><strong>Recomeços</strong></div></div>
+      <div class="mes"><img src="img/fev.jpg" alt=""><div><small>Fevereiro</small><strong>Coração em Paz</strong></div></div>
+      <div class="mes"><img src="img/mar.jpg" alt=""><div><small>Março</small><strong>Quando Eu Falho</strong></div></div>
+      <div class="mes"><img src="img/abr.jpg" alt=""><div><small>Abril</small><strong>Fé que Resiste</strong></div></div>
+      <div class="mes"><img src="img/mai.jpg" alt=""><div><small>Maio</small><strong>Família</strong></div></div>
+      <div class="mes"><img src="img/jun.jpg" alt=""><div><small>Junho</small><strong>Amor e Relacionamentos</strong></div></div>
+      <div class="mes"><img src="img/jul.jpg" alt=""><div><small>Julho</small><strong>Perdas e Consolo</strong></div></div>
+      <div class="mes"><img src="img/ago.jpg" alt=""><div><small>Agosto</small><strong>Trabalho e Propósito</strong></div></div>
+      <div class="mes"><img src="img/set.jpg" alt=""><div><small>Setembro</small><strong>Corpo, Mente e Descanso</strong></div></div>
+      <div class="mes"><img src="img/out.jpg" alt=""><div><small>Outubro</small><strong>Batalhas</strong></div></div>
+      <div class="mes"><img src="img/nov.jpg" alt=""><div><small>Novembro</small><strong>Crescendo com Deus</strong></div></div>
+      <div class="mes"><img src="img/dez.jpg" alt=""><div><small>Dezembro</small><strong>Esperança</strong></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="centro">
+  <div class="wrap">
+    <div class="cap">Veja por dentro</div>
+    <h2>Um livro bonito, feito para ler no celular</h2>
+    <div class="amostras">
+      <div><img src="img/p3.jpg" alt="Página de abertura do livro"><p>365 dias com um pastor</p></div>
+      <div><img src="img/p6.jpg" alt="Página Encontre pelo que você sente"><p>Encontre pelo que você sente</p></div>
+      <div><img src="img/p20.jpg" alt="Abertura do mês de janeiro"><p>Abertura de cada mês</p></div>
+      <div><img src="img/p28.jpg" alt="Página de um dia"><p>Um sermão por página</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="escuro centro" id="comprar">
+  <div class="wrap">
+    <div class="big365">365</div>
+    <h2>dias com um pastor ao seu lado</h2>
+    <div class="oferta">
+      <ul>
+        <li>365 sermões, um para cada dia do ano</li>
+        <li>12 temas mensais para a vida real</li>
+        <li>Versículo, mensagem, passo prático e oração em cada dia</li>
+        <li>Índice clicável e atalhos por sentimento</li>
+        <li>PDF ilustrado com 397 páginas, para ler no celular, tablet ou computador</li>
+        <li>Acesso imediato depois da compra</li>
+      </ul>
+      <div class="preco"><b>R$ 27</b><span>pagamento único</span></div>
+      <a class="btn" href="https://pay.kiwify.com.br/Mja7bup">QUERO O MEU LIVRO AGORA</a>
+      <p class="pag">Pagamento seguro pela Kiwify · Pix, cartão ou boleto</p>
+    </div>
+  </div>
+</section>
+
+<section class="centro">
+  <div class="wrap">
+    <div class="cap">Como funciona</div>
+    <h2>Simples assim</h2>
+    <div class="como">
+      <div><b>1. COMPRE</b><p>Clique no botão e pague com Pix, cartão ou boleto.</p></div>
+      <div><b>2. RECEBA</b><p>Chega no seu e-mail o acesso à área de membros.</p></div>
+      <div><b>3. BAIXE</b><p>Baixe o PDF e salve no celular.</p></div>
+      <div><b>4. LEIA</b><p>Um dia de cada vez, ou direto no que você precisa hoje.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-creme">
+  <div class="wrap">
+    <div class="garantia">
+      <div class="selo">7<small>DIAS</small></div>
+      <div>
+        <h3 class="serif" style="color:#13204a;font-size:22px;margin-bottom:6px">Garantia de 7 dias</h3>
+        <p>Se por qualquer motivo o livro não for para você, peça o reembolso em até 7 dias após a compra e receba 100% do seu dinheiro de volta.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="centro"><div class="cap">Dúvidas</div><h2>Perguntas frequentes</h2></div>
+    <div class="faq">
+      <details><summary>O livro é físico ou digital?</summary><p>É um livro digital em PDF. Você recebe o acesso por e-mail logo após a compra e pode ler no celular, no tablet ou no computador.</p></details>
+      <details><summary>Preciso ser evangélico para ler?</summary><p>Não. O ensino segue a fé evangélica, mas a linguagem é acolhedora para cristãos de qualquer igreja e para quem ainda está conhecendo a Deus.</p></details>
+      <details><summary>Preciso ler na ordem, do Dia 1 ao 365?</summary><p>Não precisa. Você pode ler um dia por vez ou ir direto ao que está vivendo, pela página "Encontre pelo que você sente".</p></details>
+      <details><summary>Quais versículos são usados?</summary><p>Os textos bíblicos estão em tradução livre, em português atual, para facilitar a leitura. Cada um traz a referência para você conferir na sua Bíblia.</p></details>
+      <details><summary>Como recebo o livro?</summary><p>Depois que o pagamento é aprovado, você recebe um e-mail com o acesso à área de membros, onde o PDF fica disponível para download. No Pix e no cartão, o acesso é imediato.</p></details>
+      <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. É só pedir o reembolso dentro desse prazo.</p></details>
+    </div>
+    <div class="centro" style="margin-top:40px"><a class="btn" href="https://pay.kiwify.com.br/Mja7bup">QUERO O MEU LIVRO AGORA</a></div>
+  </div>
+</section>
+
+<footer>
+  <b>Um Pastor ao Seu Lado</b><br>
+  Este livro é uma companhia de fé e não substitui a sua igreja nem acompanhamento médico ou psicológico.<br>
+  Se você está pensando em tirar a própria vida, ligue para o CVV: 188 (24 horas, gratuito).<br>
+  © 2026 · Todos os direitos reservados
+</footer>
+
+<div class="fixo"><a class="btn" href="https://pay.kiwify.com.br/Mja7bup">QUERO O MEU LIVRO · R$ 27</a></div>
+
+</body>
+</html>
